@@ -76,3 +76,4 @@
 - Claude API로 불만 유형 분류·집계
 - 결과: 분야별 "반복 불만 Top N + 해당 앱 + 예시 리뷰" 리포트 (CSV/Markdown)
 - 위 분야 목록 순서대로 실행해 후보 압축
+- 상태: 스크립트 작성 완료 → [`review_research/`](review_research/README.md). 분야 1부터 로컬에서 실행 예정

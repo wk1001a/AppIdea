@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+# 원본 리뷰 데이터는 커밋하지 않음 (리포트만 커밋)
+data/*/reviews.csv
+data/*/classified.jsonl

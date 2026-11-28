@@ -1,0 +1,2 @@
+google-play-scraper>=1.2.7
+anthropic>=2.14.0
